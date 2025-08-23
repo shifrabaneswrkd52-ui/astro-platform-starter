@@ -1,0 +1,47 @@
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding-top: 180px;
+    }
+    
+    .top-header .container {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .header-content {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .search-bar {
+        margin: 8px 0;
+        width: 100%;
+    }
+    
+    .main-nav ul {
+        flex-direction: column;
+    }
+    
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        display: none;
+    }
+    
+    .main-nav ul li.active .dropdown-menu {
+        display: block;
+    }
+    
+    .slide {
+        height: 250px;
+    }
+    
+    .products {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    }
+    
+    .main-nav {
+        top: 90px;
+    }
+}
